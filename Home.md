@@ -1,15 +1,15 @@
-Juegos:
+- Juegos:
 
 
-	persona:
+	-persona:
 
 
-	ordenador:
+	-ordenador:
 
 
-introduccion inicial:
+- introduccion inicial:
 
-	apraece el titulo del juego en grande, despues dos botones uno iniciar el tutorial/intro y otro de quitarlo y saltar al juego directamente.
+	-apraece el titulo del juego en grande, despues dos botones uno iniciar el tutorial/intro y otro de quitarlo y saltar al juego directamente.
 
 	- al darle a la opcion de introduccion saldra una ventana partida en 3, de uno de los juegos, en cada una de las partes parecera un tema distinto, dependiendo de la vision de cada usuario yno srra mas agradable a los ojos que otr o directamente uno lo vera mejor, en el caso de los daltonicos.
 
