@@ -41,7 +41,7 @@ Para llevar a cabo esta opción nos apoyaremos en la librería TextToSpeech.
 # Componente tercero
 ## Temas relacionados
 
-Tacto y vista
+Tacto, vista, mas concreatmente relacionado con la compresion lectora de los usuarios y el tiempo necesario para el procesamiento del un texto.
 
 ## Idea
 
@@ -59,6 +59,29 @@ Se utilizaran las opciones de textView
 
 ## El fantasma de la opera
 
+### Temas relacionados
+
+Vista, tacto y oído
+
 ### Idea
 
-El juego consistirá en un conjuto de puertas y u
+El juego consistirá en un conjunto de puertas y una habitacion para el fantasma. Uno de los jugadores tendrá el rol de fantasma y los demás el rol de humanos (monigotes de opera).
+
+### Propuesta de diseño
+
+Habrá una cuadricula de 3x3,en un instante dado por cada una de las puertas podrá aparecer uno de los humanos (el humano toca la puerta), entonces el fantasma tendrá que ir a asustar al humano desde su habitación (el usuario debe de arrastrar por la pantalla al fantasma hasta la puerta por la que ha aparecido el humano). Cuando el humano toca una de las puertas aparte de aparecer sonara un sonido especifico para cada una de las puertas Gana el humano que más veces haya aparecido o el fantasma que más personas haya asustado.
+
+### Implementación
+
+Aun por definir
+
+## El compositor manco
+
+### Temas relacionados
+
+vista, oído y memoria
+
+### Idea
+
+Se mostraran un conjuntos de sonidos, y por turnos cada uno de los usuarios tiene que repetir todos los sonidos que han cogido sus compañeros anteriormente y añadir uno más a la secuencia. Al terminar la ronda sonaran todos. Un jugador pierde cuando se equivoca en seleccioanr uno de los sonidos, es decir no reliza la secuancia de forma correcta.
+
