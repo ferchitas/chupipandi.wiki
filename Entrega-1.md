@@ -54,3 +54,11 @@ En un principio los textos que aparecen en el juego serán breves pero se dará 
 ## Implementación
 
 Se utilizaran las opciones de textView
+
+# Juegos
+
+## El fantasma de la opera
+
+### Idea
+
+El juego consistirá en un conjuto de puertas y u
