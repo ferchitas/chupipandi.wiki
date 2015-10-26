@@ -22,14 +22,14 @@ El cambio de tema no aparecerá solo inicialmente, también se podrá cambiar en
 Para implementarlo solo habrá que crear un conjunto de estilos distintos aplicárselo a la imagen y mas tarde añadir tres botones uno en cada una de las opciones.
 
 # Complemento segundo
-# Temas relacionados
+## Temas relacionados
  El oído y el tacto
 
-# Idea
+## Idea
 
 Este componente tratará el uso de lectura de textos para usuarios con baja capacidad visual.
 
-# Propuesta de diseño
+## Propuesta de diseño
 
 La aplicación leerá los textos que nos van apareciendo al igual que comenta en que ventana estamos o que juego hemos seleccionado. 
 Por defecto estaría desactivado aunque después de realizar la prueba de daltonismo se mostrara la opción de activar este modo lectura; si se activa automáticamente cada vez que aparece un texto lo lee pero no solo eso en el caso de no quedar claro donde estamos o que hacer podemos remover el dispositivo para que de una explicación mas detallada de otros datos no comentados.
@@ -38,7 +38,7 @@ Por defecto estaría desactivado aunque después de realizar la prueba de dalton
 
 Para llevar a cabo esta opción nos apoyaremos en la librería TextToSpeech.
 
-### Componente tercero
+# Componente tercero
 ## Temas relacionados
 
 Tacto y vista
@@ -47,10 +47,10 @@ Tacto y vista
 
 Este componente tratará las distintas opciones de como se puede mostrar un texto
 
-# Propuesta de diseño
+## Propuesta de diseño
 
 En un principio los textos que aparecen en el juego serán breves pero se dará la opción de agregar explicaciones mas extensas para ayudar a sordos. Sobre cualquier texto si se da doble toque aparecerá un nuevo texto, explicando mas detalladamente lo que hay que realizar.
 
-# Implementación
+## Implementación
 
 Se utilizaran las opciones de textView
