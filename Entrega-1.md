@@ -41,7 +41,7 @@ Para llevar a cabo esta opción nos apoyaremos en la librería TextToSpeech.
 # Componente tercero
 ## Temas relacionados
 
-Tacto, vista, mas concreatmente relacionado con la compresion lectora de los usuarios y el tiempo necesario para el procesamiento del un texto.
+Tacto, vista, mas concretamente relacionado con la compresión lectora de los usuarios y el tiempo necesario para el procesamiento del un texto.
 
 ## Idea
 
@@ -54,6 +54,18 @@ En un principio los textos que aparecen en el juego serán breves pero se dará 
 ## Implementación
 
 Se utilizaran las opciones de textView
+
+# Componente cuarto
+## idea
+
+vista, memoria y razonamiento
+
+## Propuesta de diseño
+La aplicación estará en varios idiomas los cuales cambiaran de forma automática dependiendo del idioma que tenga el usuario en su teléfono.
+
+## Implementación
+
+Habrá una carpeta values especial para cada idioma, dentro de ella tendremos un archivo String.xml en el que se encontrarán todas las cadenas utilizadas en la aplicación traducidas a su correspondiente idioma.
 
 # Juegos
 
